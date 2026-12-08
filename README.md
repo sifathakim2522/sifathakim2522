@@ -12,7 +12,7 @@ My projects focus on React interfaces, Node.js APIs, and the fundamentals behind
 | [E-commerce Website](https://github.com/sifathakim2522/E-Commerce_Website) | Storefront, administration, and commerce APIs | React, Node.js, MongoDB |
 | [Inventory Management](https://github.com/sifathakim2522/inventory-management-website) | Products, suppliers, categories, and orders | React, Express, MongoDB |
 | [CPU Scheduling Simulator](https://github.com/sifathakim2522/CPU-Scheduling-Simulator-) | Scheduling algorithms, metrics, and terminal Gantt charts | C++ |
-
+| [ AI-for-Urban-Dengue-Outbreak](https://github.com/sifathakim2522/AI-for-Urban-Dengue-Outbreak)|
 ## Current focus
 
 - Building and documenting full-stack applications.
